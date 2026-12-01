@@ -769,7 +769,8 @@
     "note": "Club privé · Dès 19h30 · Flyer officiel de l’album Synology EVENTS.",
     "source": "google-calendar",
     "sourceUid": "6gq3cohhckq6abb668q38b9k6gsjgb9occqjebb370rj0chg6sqm2or6c8@google.com",
-    "imageType": "flyer"
+    "imageType": "flyer",
+    "source_album_item_id": "162667"
   },
   {
     "date": "2026-11-26",
@@ -817,82 +818,130 @@
     "date": "2027-02-05",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "20:10",
+    "time": "20:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-35.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "utq4jqqufti7ck857cflrv5iac@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-02-06",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "14:10",
+    "time": "14:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-36.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "b5pp695q56e86epclovrfihirc@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-02-13",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "14:10",
+    "time": "14:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-37.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "vtvr0l1dlovf6usgqmgh9ht618@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-02-14",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "15:10",
+    "time": "15:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-38.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "vsdbsvjl11nf1q9sb9dt9hoi1o@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-02-20",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "14:10",
+    "time": "14:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-39.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "483m0tgtajcdggg0jntn6clnak@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-02-21",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "15:10",
+    "time": "15:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-40.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "qcrms7goutl104gohdt0dg0b08@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-03-05",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "20:10",
+    "time": "20:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-41.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "3q6frsgvri72us7u6dn2qqvq5o@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-03-06",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "14:10",
+    "time": "14:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-42.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "d8d8ucfjje18ev1m559vr6t430@google.com",
+    "source_album_item_id": "163042"
   },
   {
     "date": "2027-03-13",
     "title": "Rugby · Tournoi des Six Nations",
     "club": "70’s Blood",
-    "time": "14:10",
+    "time": "14:00",
     "place": "Chemin du Montillier 7, Vucherens",
-    "image": "assets/flyer-43.jpg",
-    "note": "Ouverture 1 heure avant le premier match. Horaires selon le calendrier joint."
+    "image": "assets/70s-blood-six-nations-2027.jpg",
+    "note": "Horaire d’ouverture confirmé sur le flyer Synology. Bières, hot-dogs et croque-monsieur.",
+    "imageType": "flyer",
+    "source": "google-calendar",
+    "sourceUid": "9rhdp44j7v4dtlvou5i9ukntd8@google.com",
+    "source_album_item_id": "163042"
+  },
+  {
+    "date": "2027-03-27",
+    "time": "09:30",
+    "club": "70’s Blood",
+    "title": "Réunion des amicales",
+    "place": "Chemin du Montillier 7, 1509 Vucherens",
+    "source": "google-calendar",
+    "sourceUid": "ffb49b4b2d5c48a490413e2957b278c8@google.com",
+    "image": "assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043",
+    "imageType": "flyer"
   },
   {
     "date": "2027-05-21",
@@ -1001,7 +1050,8 @@
     "place": "Chemin de la Biole 8, Box 46, 1860 Aigle",
     "image": "assets/les-ours-open-bar-2026-12-04.jpg",
     "note": "Food, Drink & Musik · Club privé · Dès 19 h 30.",
-    "imageType": "flyer"
+    "imageType": "flyer",
+    "source_album_item_id": "162932"
   },
   {
     "date": "2026-11-28",
@@ -1011,7 +1061,8 @@
     "place": "Chemin du Marais 6, 1032 Romanel-sur-Lausanne",
     "image": "assets/grupo-motards-fc-porto-cabidela-2026-11-28.jpg",
     "note": "25 CHF par personne · Dessert inclus · Réservations : 079 605 99 58. Horaire non indiqué sur le flyer.",
-    "imageType": "flyer"
+    "imageType": "flyer",
+    "source_album_item_id": "162920"
   },
   {
     "date": "2026-11-27",
@@ -1021,7 +1072,8 @@
     "place": "17 route de Pontarlier, 25300 Granges-Narboz, France",
     "image": "https://chrislorduv.de8.quickconnect.to/synofoto/api/v2/p/Thumbnail/get?id=147289&cache_key=%22147289_1795593802%22&type=%22unit%22&size=%22xl%22&passphrase=%22eFryZqzyb%22&_sharing_id=%22eFryZqzyb%22",
     "note": "Club privé. Repas : tarte flambée, salade verte et mousse au chocolat. Horaire non précisé sur le flyer.",
-    "imageType": "flyer"
+    "imageType": "flyer",
+    "source_album_item_id": "162970"
   },
   {
     "date": "2026-11-26",
@@ -1031,7 +1083,8 @@
     "place": "Chemin de la Poya 8, 1610 Oron-la-Ville",
     "image": "https://chrislorduv.de8.quickconnect.to/synofoto/api/v2/p/Thumbnail/get?id=147303&cache_key=%22147303_1795697001%22&type=%22unit%22&size=%22sm%22&passphrase=%22eFryZqzyb%22&_sharing_id=%22eFryZqzyb%22",
     "note": "Ouverture annoncée à 19h30. Adresse du clubhouse confirmée par Chris.",
-    "imageType": "flyer"
+    "imageType": "flyer",
+    "source_album_item_id": "162984"
   },
   {
     "date": "2026-12-04",
@@ -1061,17 +1114,6 @@
     "sourceUid": "5qmgble79ktftrmnp19cig9vis@google.com"
   },
   {
-    "date": "2027-03-27",
-    "time": "09:30",
-    "club": "70’s Blood",
-    "title": "Réunion des amicales",
-    "place": "Chemin du Montillier 7, 1509 Vucherens",
-    "source": "google-calendar",
-    "sourceUid": "ffb49b4b2d5c48a490413e2957b278c8@google.com",
-    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
-    "source_album_item_id": "163043"
-  },
-  {
     "date": "2027-04-24",
     "time": "11:00",
     "club": "70’s Blood",
@@ -1079,8 +1121,9 @@
     "place": "Chemin du Montillier 7, 1509 Vucherens",
     "source": "google-calendar",
     "sourceUid": "8f8248ea03474d1fbff3bb5320875daf@google.com",
-    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
-    "source_album_item_id": "163043"
+    "image": "assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043",
+    "imageType": "flyer"
   },
   {
     "date": "2027-05-29",
@@ -1090,8 +1133,9 @@
     "place": "Chemin du Montillier 7, 1509 Vucherens",
     "source": "google-calendar",
     "sourceUid": "48a318ddc31b4fd4a4bcf5c87252a3dd@google.com",
-    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
-    "source_album_item_id": "163043"
+    "image": "assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043",
+    "imageType": "flyer"
   },
   {
     "date": "2027-07-10",
@@ -1101,7 +1145,8 @@
     "place": "Chemin du Montillier 7, 1509 Vucherens",
     "source": "google-calendar",
     "sourceUid": "78d1b7f095af47cd91e73dcd30515568@google.com",
-    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
-    "source_album_item_id": "163043"
+    "image": "assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043",
+    "imageType": "flyer"
   }
 ]
