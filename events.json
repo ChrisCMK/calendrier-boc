@@ -1032,5 +1032,76 @@
     "image": "https://chrislorduv.de8.quickconnect.to/synofoto/api/v2/p/Thumbnail/get?id=147303&cache_key=%22147303_1795697001%22&type=%22unit%22&size=%22sm%22&passphrase=%22eFryZqzyb%22&_sharing_id=%22eFryZqzyb%22",
     "note": "Ouverture annoncée à 19h30. Adresse du clubhouse confirmée par Chris.",
     "imageType": "flyer"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "20:30",
+    "club": "Psycho Mekanix",
+    "title": "Open House",
+    "place": "Lieu à confirmer",
+    "source": "google-calendar",
+    "sourceUid": "_8cp42h9j6ss36ba28gq30b9k64sj6ba18orkaba2892jecpl8d232c1k88@google.com"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "",
+    "club": "Horde of Eagles",
+    "title": "Open",
+    "place": "Lieu à confirmer",
+    "source": "google-calendar",
+    "sourceUid": "1s69htgmnj8n6ah6o8p9tq5p4a@google.com"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "",
+    "club": "Street Chopper’s",
+    "title": "2e anniversaire",
+    "place": "Lieu à confirmer",
+    "source": "google-calendar",
+    "sourceUid": "5qmgble79ktftrmnp19cig9vis@google.com"
+  },
+  {
+    "date": "2027-03-27",
+    "time": "09:30",
+    "club": "70’s Blood",
+    "title": "Réunion des amicales",
+    "place": "Chemin du Montillier 7, 1509 Vucherens",
+    "source": "google-calendar",
+    "sourceUid": "ffb49b4b2d5c48a490413e2957b278c8@google.com",
+    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043"
+  },
+  {
+    "date": "2027-04-24",
+    "time": "11:00",
+    "club": "70’s Blood",
+    "title": "Pâtes du chalet",
+    "place": "Chemin du Montillier 7, 1509 Vucherens",
+    "source": "google-calendar",
+    "sourceUid": "8f8248ea03474d1fbff3bb5320875daf@google.com",
+    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043"
+  },
+  {
+    "date": "2027-05-29",
+    "time": "11:00",
+    "club": "70’s Blood",
+    "title": "Rôtis",
+    "place": "Chemin du Montillier 7, 1509 Vucherens",
+    "source": "google-calendar",
+    "sourceUid": "48a318ddc31b4fd4a4bcf5c87252a3dd@google.com",
+    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043"
+  },
+  {
+    "date": "2027-07-10",
+    "time": "11:00",
+    "club": "70’s Blood",
+    "title": "Burger",
+    "place": "Chemin du Montillier 7, 1509 Vucherens",
+    "source": "google-calendar",
+    "sourceUid": "78d1b7f095af47cd91e73dcd30515568@google.com",
+    "image": "https://sorties-brother-of-cause.saiyan-supa-chris.chatgpt.site/assets/70s-blood-programme-2027.jpg",
+    "source_album_item_id": "163043"
   }
 ]
