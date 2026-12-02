@@ -1148,5 +1148,15 @@
     "image": "assets/70s-blood-programme-2027.jpg",
     "source_album_item_id": "163043",
     "imageType": "flyer"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "19:00",
+    "club": "Red Slayers MC",
+    "title": "Visite",
+    "place": "",
+    "note": "19:00–20:00. Lieu non renseigné dans Google Agenda B.O.C.",
+    "source": "google-calendar",
+    "sourceUid": "71b7prikstt53etp6uvjbs2eop@google.com"
   }
 ]
