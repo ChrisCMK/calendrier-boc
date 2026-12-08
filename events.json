@@ -800,7 +800,10 @@
     "time": "18:00",
     "place": "Chemin du Montillier 7, Vucherens",
     "image": "assets/gmail-70s-jeudredis-2026.jpg",
-    "note": "18:00–22:00. Invitation confirmée par le club."
+    "note": "18:00–22:00. Invitation confirmée par le club.",
+    "source": "google-calendar",
+    "sourceUid": "do6lci2ibhkbj99evu8gdpqgb8@google.com",
+    "imageType": "flyer"
   },
   {
     "date": "2026-12-19",
@@ -948,7 +951,7 @@
     "time": "",
     "club": "The Ghosts",
     "title": "The Ghosts Loyalty",
-    "place": "Lieu à confirmer",
+    "place": "",
     "image": "assets/logo-the-ghosts.svg",
     "note": "Importé depuis le Google Agenda B.O.C. · Jusqu’au 23.05.2027",
     "source": "google-calendar",
@@ -1097,19 +1100,20 @@
   },
   {
     "date": "2026-12-11",
-    "time": "",
+    "time": "19:00",
     "club": "Horde of Eagles",
     "title": "Open",
-    "place": "Lieu à confirmer",
+    "place": "",
     "source": "google-calendar",
-    "sourceUid": "1s69htgmnj8n6ah6o8p9tq5p4a@google.com"
+    "sourceUid": "1s69htgmnj8n6ah6o8p9tq5p4a@google.com",
+    "note": "19:00–23:00. Lieu non renseigné dans Google Agenda B.O.C."
   },
   {
     "date": "2026-12-12",
     "time": "",
     "club": "Street Chopper’s",
     "title": "2e anniversaire",
-    "place": "Lieu à confirmer",
+    "place": "",
     "source": "google-calendar",
     "sourceUid": "5qmgble79ktftrmnp19cig9vis@google.com"
   },
@@ -1165,9 +1169,11 @@
     "club": "Celtics MC",
     "title": "Petit Nouvel-An",
     "place": "",
-    "note": "Date annoncée sur le flyer CELTICS MC — EVENTS 2027. Horaire et lieu non indiqués sur le flyer.",
+    "note": "Heure et lieu non indiqués sur le flyer.",
     "source": "google-calendar",
-    "sourceUid": "1jnbn44r8t924l3iv667pbjm1k"
+    "sourceUid": "1jnbn44r8t924l3iv667pbjm1k@google.com",
+    "image": "assets/celtics-events-2027.jpg",
+    "imageType": "flyer"
   },
   {
     "date": "2027-03-06",
@@ -1175,9 +1181,11 @@
     "club": "Celtics MC",
     "title": "Cocktails Night",
     "place": "",
-    "note": "Date annoncée sur le flyer CELTICS MC — EVENTS 2027. Horaire et lieu non indiqués sur le flyer.",
+    "note": "Heure et lieu non indiqués sur le flyer.",
     "source": "google-calendar",
-    "sourceUid": "f20fte5l437qctokubkgfppcnc"
+    "sourceUid": "f20fte5l437qctokubkgfppcnc@google.com",
+    "image": "assets/celtics-events-2027.jpg",
+    "imageType": "flyer"
   },
   {
     "date": "2027-05-08",
@@ -1185,9 +1193,11 @@
     "club": "Celtics MC",
     "title": "Sunshine Party",
     "place": "",
-    "note": "Date annoncée sur le flyer CELTICS MC — EVENTS 2027. Horaire et lieu non indiqués sur le flyer.",
+    "note": "Heure et lieu non indiqués sur le flyer.",
     "source": "google-calendar",
-    "sourceUid": "q3rs7d76e1t92pff9f3sm3ihfg"
+    "sourceUid": "q3rs7d76e1t92pff9f3sm3ihfg@google.com",
+    "image": "assets/celtics-events-2027.jpg",
+    "imageType": "flyer"
   },
   {
     "date": "2027-09-25",
@@ -1195,9 +1205,11 @@
     "club": "Celtics MC",
     "title": "27ème anniversaire",
     "place": "",
-    "note": "Date annoncée sur le flyer CELTICS MC — EVENTS 2027. Horaire et lieu non indiqués sur le flyer.",
+    "note": "Heure et lieu non indiqués sur le flyer.",
     "source": "google-calendar",
-    "sourceUid": "i3a4ui3aq11nf65kgkr97kl26c"
+    "sourceUid": "i3a4ui3aq11nf65kgkr97kl26c@google.com",
+    "image": "assets/celtics-events-2027.jpg",
+    "imageType": "flyer"
   },
   {
     "date": "2027-11-27",
@@ -1205,8 +1217,10 @@
     "club": "Celtics MC",
     "title": "Support Party",
     "place": "",
-    "note": "Date annoncée sur le flyer CELTICS MC — EVENTS 2027. Horaire et lieu non indiqués sur le flyer.",
+    "note": "Heure et lieu non indiqués sur le flyer.",
     "source": "google-calendar",
-    "sourceUid": "ofebo3g09jrgnhq4kbedelgr4g"
+    "sourceUid": "ofebo3g09jrgnhq4kbedelgr4g@google.com",
+    "image": "assets/celtics-events-2027.jpg",
+    "imageType": "flyer"
   }
 ]
